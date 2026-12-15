@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Beispiel: Wetterbericht Festtage einbinden</title>
+  <style>body{font-family:system-ui,sans-serif;margin:2rem;color:#1a1a1a;display:grid;gap:3rem}</style>
+</head>
+<body>
+  <!-- Sprache aus <html lang> (hier Deutsch) -->
+  <div id="wetterbericht-festtage"></div>
+  <script src="wetterbericht-feiertage.js" defer></script>
+
+  <!-- Weitere Sprachen auf derselben Seite, nur zur Demonstration -->
+  <div id="wb-fr"></div>
+  <script src="wetterbericht-feiertage.js" data-lang="fr" data-target="#wb-fr" defer></script>
+  <div id="wb-it"></div>
+  <script src="wetterbericht-feiertage.js" data-lang="it" data-target="#wb-it" defer></script>
+</body>
+</html>

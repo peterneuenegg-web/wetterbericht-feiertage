@@ -1,0 +1,57 @@
+{
+  "updated": "2026-12-15",
+  "de": {
+    "title": "Das Weihnachtswetter 2026",
+    "regions": [
+      {
+        "name": "Norden",
+        "text": "Im Norden werden die Weihnachtstage voraussichtlich grau und stark bewölkt. An Heiligabend ist zeitweise Regen möglich, die Temperaturen liegen zwischen 3 und 5 Grad. Am Weihnachtstag und am Stephanstag bleibt es tendenziell bedeckt mit Temperaturen zwischen 2 und 5 Grad. Auch am Sonntag ändert sich wenig, die Temperaturen liegen zwischen 3 und 5 Grad. Vereinzelte Niederschläge sind an allen Tagen möglich, die Schneefallgrenze liegt meist knapp über 1000 Metern. Die Chance auf weisse Weihnachten im Flachland ist eher klein."
+      },
+      {
+        "name": "Süden",
+        "text": "Im Süden werden die Weihnachtstage voraussichtlich überwiegend sonnig mit nur wenigen Wolken. An Heiligabend liegen die Temperaturen zwischen 2 und 8 Grad. Vom Weihnachtstag bis Sonntag bleibt es ähnlich freundlich mit Temperaturen zwischen 1 und 7 Grad. Niederschlag ist kaum zu erwarten."
+      },
+      {
+        "name": "Westen",
+        "text": "In der Westschweiz starten die Weihnachtstage voraussichtlich bedeckt, an Heiligabend ist zeitweise Regen möglich. Die Temperaturen liegen dann zwischen 1 und 5 Grad. Am Weihnachtstag und am Stephanstag bleibt es tendenziell bedeckt mit Temperaturen zwischen 1 und 6 Grad. Am Sonntag liegen die Temperaturen zwischen 2 und 6 Grad, vereinzelte Niederschläge sind möglich."
+      }
+    ],
+    "note": "Prognosestand: 15. Dezember 2026"
+  },
+  "fr": {
+    "title": "La météo de Noël 2026",
+    "regions": [
+      {
+        "name": "Nord",
+        "text": "Au nord, les fêtes de Noël s'annoncent grises et très nuageuses. La veille de Noël, de la pluie est possible par moments, les températures se situent entre 3 et 5 degrés. Le jour de Noël et à la Saint-Étienne, le temps reste plutôt couvert avec des températures entre 2 et 5 degrés. Dimanche, peu de changement, les températures se situent entre 3 et 5 degrés. Quelques précipitations sont possibles tous les jours, la limite des chutes de neige se situe généralement juste au-dessus de 1000 mètres. Les chances d'un Noël blanc en plaine sont plutôt faibles."
+      },
+      {
+        "name": "Sud",
+        "text": "Au sud, les fêtes de Noël s'annoncent majoritairement ensoleillées avec seulement quelques nuages. La veille de Noël, les températures se situent entre 2 et 8 degrés. Du jour de Noël à dimanche, le temps reste tout aussi agréable avec des températures entre 1 et 7 degrés. Peu ou pas de précipitations sont attendues."
+      },
+      {
+        "name": "Ouest",
+        "text": "En Suisse romande, les fêtes de Noël devraient débuter sous un ciel couvert, de la pluie est possible par moments la veille de Noël. Les températures se situent alors entre 1 et 5 degrés. Le jour de Noël et à la Saint-Étienne, le temps reste plutôt couvert avec des températures entre 1 et 6 degrés. Dimanche, les températures se situent entre 2 et 6 degrés, quelques précipitations sont possibles."
+      }
+    ],
+    "note": "Prévisions du 15 décembre 2026"
+  },
+  "it": {
+    "title": "Il meteo di Natale 2026",
+    "regions": [
+      {
+        "name": "Nord",
+        "text": "Al nord le festività natalizie si preannunciano grigie e molto nuvolose. La vigilia di Natale sono possibili piogge a tratti, le temperature si attestano tra 3 e 5 gradi. Il giorno di Natale e a Santo Stefano il cielo resta tendenzialmente coperto con temperature tra 2 e 5 gradi. Anche domenica cambia poco, le temperature si attestano tra 3 e 5 gradi. Precipitazioni isolate sono possibili ogni giorno, il limite delle nevicate si situa perlopiù poco sopra i 1000 metri. Le probabilità di un Natale bianco in pianura sono piuttosto basse."
+      },
+      {
+        "name": "Sud",
+        "text": "Al sud le festività natalizie si preannunciano perlopiù soleggiate con solo poche nuvole. La vigilia di Natale le temperature si attestano tra 2 e 8 gradi. Dal giorno di Natale a domenica il tempo resta altrettanto gradevole con temperature tra 1 e 7 gradi. Non sono attese precipitazioni di rilievo."
+      },
+      {
+        "name": "Ovest",
+        "text": "Nella Svizzera occidentale le festività natalizie dovrebbero iniziare con cielo coperto, la vigilia di Natale sono possibili piogge a tratti. Le temperature si attestano allora tra 1 e 5 gradi. Il giorno di Natale e a Santo Stefano il cielo resta tendenzialmente coperto con temperature tra 1 e 6 gradi. Domenica le temperature si attestano tra 2 e 6 gradi, sono possibili precipitazioni isolate."
+      }
+    ],
+    "note": "Previsioni del 15 dicembre 2026"
+  }
+}
