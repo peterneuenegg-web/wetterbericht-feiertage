@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "de": {
     "title": "Das Weihnachtswetter 2026",
     "regions": [
       {
         "name": "Norden",
-        "text": "Im Norden bleibt es über die Festtage voraussichtlich oft bewölkt mit zeitweiligem Niederschlag, dazwischen sind auch trockene und hellere Abschnitte möglich. An Heiligabend und am Weihnachtstag ist Niederschlag am wahrscheinlichsten, dabei kann zeitweise auch Schnee bis in tiefe Lagen fallen. Ob es im Flachland für eine Schneedecke reicht, ist noch unsicher. Am Stephanstag und am Sonntag wird es tendenziell etwas freundlicher. Die Temperaturen liegen voraussichtlich zwischen -2 und 10 Grad, wobei die Höchstwerte noch unsicher sind."
+        "text": "Im Norden präsentieren sich die Festtage voraussichtlich oft grau mit wechselnder Bewölkung. An Heiligabend ist zeitweise etwas Niederschlag möglich, dabei können bei einer Schneefallgrenze um 500 Meter auch im Flachland einzelne Flocken fallen. Eine Schneedecke in tiefen Lagen ist nach heutigem Stand eher unwahrscheinlich. Der Weihnachtstag bleibt bewölkt und weitgehend trocken, am Stephanstag zeigt sich tendenziell öfter die Sonne. Am Sonntag sind wieder vereinzelt Niederschläge möglich. Die Temperaturen liegen voraussichtlich zwischen -4 und 4 Grad, tagsüber sind örtlich auch etwas mildere Werte möglich."
       },
       {
         "name": "Süden",
-        "text": "Im Süden zeigen sich die Festtage voraussichtlich von der freundlichen Seite mit viel Sonnenschein, zeitweise weht Nordwind. An Heiligabend ziehen noch einige Wolken durch, ab dem Weihnachtstag ist es meist sonnig. Die Temperaturen liegen zwischen 1 und 7 Grad, tagsüber sind örtlich auch bis zu 11 Grad möglich. Mit nennenswertem Niederschlag ist kaum zu rechnen."
+        "text": "Im Süden verlaufen die Festtage voraussichtlich meist sonnig und trocken, zeitweise weht Nordwind. Entlang der Alpen können von Norden her immer wieder Wolken übergreifen, im nördlichen Tessin ist es daher zeitweise auch bewölkt. Nennenswerter Niederschlag ist vor allem in Alpennähe möglich. Die Temperaturen liegen zwischen 0 und 7 Grad, tagsüber sind örtlich bis zu 10 Grad möglich."
       },
       {
         "name": "Westen",
-        "text": "In der Westschweiz ist es an den Festtagen voraussichtlich oft bewölkt. An Heiligabend ist zeitweise Regen zu erwarten, die Temperaturen liegen zwischen 0 und 4 Grad. Am Weihnachtstag und am Stephanstag bleibt es eher grau und tendenziell trocken, bei Temperaturen zwischen -1 und 5 Grad. Am Sonntag zeigt sich zeitweise die Sonne, die Temperaturen liegen zwischen 0 und 6 Grad. Tagsüber sind auch etwas mildere Werte möglich."
+        "text": "In der Westschweiz bleibt es an Heiligabend und am Weihnachtstag voraussichtlich meist bedeckt. An Heiligabend ist vereinzelt Niederschlag möglich, der Weihnachtstag bleibt tendenziell trocken. Am Stephanstag und am Sonntag wird es freundlicher mit sonnigen Abschnitten, am Sonntag sind aber wieder einzelne Niederschläge möglich. Die Temperaturen liegen voraussichtlich zwischen -3 und 5 Grad."
       }
     ],
-    "note": "Prognosestand: 16. Dezember 2026, 07:49 Uhr"
+    "note": "Prognosestand: 17. Dezember 2026, 06:39 Uhr"
   },
   "fr": {
     "title": "La météo de Noël 2026",
     "regions": [
       {
         "name": "Nord",
-        "text": "Au nord, le temps devrait rester souvent nuageux pendant les fêtes avec des précipitations intermittentes, entrecoupées de phases sèches et plus lumineuses. La veille de Noël et le jour de Noël, les précipitations sont les plus probables et pourront par moments tomber sous forme de neige jusqu'à basse altitude. Il reste incertain si une couche de neige se formera en plaine. À la Saint-Étienne et dimanche, le temps devrait devenir un peu plus agréable. Les températures se situent probablement entre -2 et 10 degrés, les maximales restant encore incertaines."
+        "text": "Au nord, les fêtes devraient se présenter souvent sous un ciel gris avec une nébulosité changeante. La veille de Noël, quelques précipitations sont possibles par moments et, avec une limite des chutes de neige vers 500 mètres, quelques flocons pourraient tomber jusqu'en plaine. Selon les prévisions actuelles, une couche de neige à basse altitude reste plutôt improbable. Le jour de Noël reste nuageux et en grande partie sec, puis le soleil devrait se montrer plus souvent à la Saint-Étienne. Dimanche, quelques précipitations isolées sont à nouveau possibles. Les températures se situent probablement entre -4 et 4 degrés, avec localement des valeurs un peu plus douces en journée."
       },
       {
         "name": "Sud",
-        "text": "Au sud, les fêtes devraient se montrer sous un jour agréable avec beaucoup de soleil et par moments du vent du nord. La veille de Noël, quelques nuages passent encore, puis le soleil domine à partir du jour de Noël. Les températures se situent entre 1 et 7 degrés, localement jusqu'à 11 degrés en journée. Peu ou pas de précipitations sont attendues."
+        "text": "Au sud, les fêtes devraient se dérouler sous un temps généralement ensoleillé et sec, avec par moments du vent du nord. Le long des Alpes, des nuages peuvent déborder du nord à plusieurs reprises, si bien que le nord du Tessin connaîtra aussi des passages nuageux. Des précipitations notables sont surtout possibles près des Alpes. Les températures se situent entre 0 et 7 degrés, localement jusqu'à 10 degrés en journée."
       },
       {
         "name": "Ouest",
-        "text": "En Suisse romande, le ciel devrait rester souvent nuageux pendant les fêtes. La veille de Noël, de la pluie est attendue par moments, les températures se situent entre 0 et 4 degrés. Le jour de Noël et à la Saint-Étienne, le temps reste plutôt gris mais tendanciellement sec, avec des températures entre -1 et 5 degrés. Dimanche, le soleil se montre par moments, les températures se situent entre 0 et 6 degrés. Des valeurs un peu plus douces sont aussi possibles en journée."
+        "text": "En Suisse romande, le ciel devrait rester le plus souvent couvert la veille de Noël et le jour de Noël. La veille de Noël, des précipitations isolées sont possibles, tandis que le jour de Noël devrait rester plutôt sec. À la Saint-Étienne et dimanche, le temps devient plus agréable avec des éclaircies, mais quelques précipitations isolées sont de nouveau possibles dimanche. Les températures se situent probablement entre -3 et 5 degrés."
       }
     ],
-    "note": "Prévisions du 16 décembre 2026 à 7h49"
+    "note": "Prévisions du 17 décembre 2026 à 6h39"
   },
   "it": {
     "title": "Il meteo di Natale 2026",
     "regions": [
       {
         "name": "Nord",
-        "text": "Al nord durante le feste il cielo dovrebbe restare spesso nuvoloso con precipitazioni intermittenti, alternate a fasi asciutte e più luminose. La vigilia di Natale e il giorno di Natale le precipitazioni sono più probabili e a tratti potranno cadere sotto forma di neve fino a quote basse. Resta incerto se in pianura si formerà un manto nevoso. A Santo Stefano e domenica il tempo dovrebbe farsi un po' più gradevole. Le temperature si attestano probabilmente tra -2 e 10 gradi, con valori massimi ancora incerti."
+        "text": "Al nord le feste dovrebbero presentarsi spesso grigie con nuvolosità variabile. La vigilia di Natale sono possibili a tratti alcune precipitazioni e, con il limite delle nevicate attorno ai 500 metri, qualche fiocco potrebbe cadere anche in pianura. Secondo le previsioni attuali, un manto nevoso a bassa quota resta piuttosto improbabile. Il giorno di Natale rimane nuvoloso e in gran parte asciutto, mentre a Santo Stefano il sole dovrebbe farsi vedere più spesso. Domenica sono di nuovo possibili precipitazioni isolate. Le temperature si attestano probabilmente tra -4 e 4 gradi, di giorno localmente anche su valori un po' più miti."
       },
       {
         "name": "Sud",
-        "text": "Al sud le feste dovrebbero presentarsi con tempo gradevole e molto sole, a tratti con vento da nord. La vigilia di Natale transitano ancora alcune nuvole, dal giorno di Natale il tempo sarà perlopiù soleggiato. Le temperature si attestano tra 1 e 7 gradi, di giorno localmente fino a 11 gradi. Non sono attese precipitazioni di rilievo."
+        "text": "Al sud le feste dovrebbero trascorrere perlopiù soleggiate e asciutte, a tratti con vento da nord. Lungo le Alpi possono sconfinare ripetutamente nuvole da nord, per cui nel Ticino settentrionale il cielo sarà a tratti anche nuvoloso. Precipitazioni di rilievo sono possibili soprattutto vicino alle Alpi. Le temperature si attestano tra 0 e 7 gradi, di giorno localmente fino a 10 gradi."
       },
       {
         "name": "Ovest",
-        "text": "Nella Svizzera occidentale il cielo dovrebbe restare spesso nuvoloso durante le feste. La vigilia di Natale sono attese piogge a tratti, le temperature si attestano tra 0 e 4 gradi. Il giorno di Natale e a Santo Stefano il tempo resta piuttosto grigio ma tendenzialmente asciutto, con temperature tra -1 e 5 gradi. Domenica il sole fa a tratti capolino, le temperature si attestano tra 0 e 6 gradi. Di giorno sono possibili anche valori un po' più miti."
+        "text": "Nella Svizzera occidentale la vigilia di Natale e il giorno di Natale il cielo dovrebbe restare perlopiù coperto. La vigilia di Natale sono possibili precipitazioni isolate, mentre il giorno di Natale dovrebbe restare tendenzialmente asciutto. A Santo Stefano e domenica il tempo si fa più gradevole con fasi soleggiate, ma domenica sono di nuovo possibili precipitazioni isolate. Le temperature si attestano probabilmente tra -3 e 5 gradi."
       }
     ],
-    "note": "Previsioni del 16 dicembre 2026 alle ore 07:49"
+    "note": "Previsioni del 17 dicembre 2026 alle ore 06:39"
   }
 }
