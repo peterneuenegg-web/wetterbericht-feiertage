@@ -1,57 +1,57 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "de": {
     "title": "Das Weihnachtswetter 2026",
     "regions": [
       {
         "name": "Norden",
-        "text": "Im Norden ist der Weihnachtstag meist stark bewölkt. Nach einem nassen Start in der Nacht fallen tagsüber nur noch vereinzelt Tropfen, vor allem in der Ostschweiz; die Schneefallgrenze steigt auf 1400 bis 1800 Meter, und auf den Gipfeln weht kräftiger Nordwind. Die Temperaturen liegen zwischen 6 und 9 Grad. Am Stephanstag lässt der Wind nach, im Flachland hält sich voraussichtlich Hochnebel, während es in den Bergen sonnig und mild ist; die Temperaturen liegen zwischen 4 und 8 Grad. Am Sonntag ziehen tendenziell mehr Wolken auf, mit etwas Regen und Schnee ab 1000 bis 1500 Metern, bei Temperaturen zwischen 2 und 6 Grad."
+        "text": "Im Norden zeigt sich der Stephanstag im Flachland meist grau, denn der Hochnebel löst sich voraussichtlich kaum auf. Oberhalb der Nebeldecke ist es dagegen sonnig und für die Jahreszeit mild, der Wind hat nachgelassen. Die Temperaturen liegen zwischen 1 und 8 Grad. Am Sonntag zieht eine Störung durch und bringt tendenziell viele Wolken und zeitweise etwas Regen, Schnee fällt ab etwa 1000 bis 1500 Metern. Die Temperaturen liegen dann zwischen 2 und 7 Grad."
       },
       {
         "name": "Süden",
-        "text": "Im Süden zeigt sich der Weihnachtstag im Tessin freundlich: Es bleibt trocken und meist sonnig, bei Temperaturen zwischen 8 und 15 Grad. Auf den Gipfeln weht dabei kräftiger Nordwind. Auch am Stephanstag ist es voraussichtlich sonnig und trocken, die Temperaturen liegen zwischen 4 und 10 Grad. Am Sonntag wird es tendenziell teilweise bewölkt, bleibt aber weitgehend trocken, mit Temperaturen zwischen 4 und 9 Grad."
+        "text": "Im Süden bleibt es am Stephanstag trocken und meist sonnig, nach einem teils dunstigen Morgen ziehen nur wenige Wolken vorbei. Die Temperaturen liegen zwischen 1 und 9 Grad. Am Sonntag wird es voraussichtlich teilweise bewölkt, die Sonne zeigt sich aber noch zeitweise. Die Temperaturen liegen zwischen 1 und 10 Grad."
       },
       {
         "name": "Westen",
-        "text": "In der Westschweiz ist der Weihnachtstag oft bewölkt, aber weitgehend trocken; im Wallis kommt am Nachmittag zeitweise die Sonne hervor. Die Temperaturen liegen zwischen 6 und 10 Grad, Schnee fällt erst oberhalb von 1400 bis 1800 Metern. Am Stephanstag wird es voraussichtlich ruhiger, in den Bergen ist es sonnig, im Flachland ist Hochnebel möglich; die Temperaturen liegen zwischen 6 und 9 Grad. Am Sonntag bringt eine Störung tendenziell mehr Wolken und Schauer, Schnee ist ab 1000 bis 1500 Metern möglich, bei Temperaturen zwischen 3 und 6 Grad."
+        "text": "In der Westschweiz beginnt der Stephanstag in tiefen Lagen mit Nebel, im Tagesverlauf wird es voraussichtlich vielerorts freundlich, besonders im Wallis und in den Bergen. Es bleibt trocken, die Temperaturen liegen zwischen 1 und 8 Grad. Am Sonntag bringt eine Störung tendenziell mehr Wolken und zeitweise etwas Regen, Schnee ist ab etwa 1000 bis 1500 Metern möglich. Die Temperaturen liegen zwischen 2 und 7 Grad."
       }
     ],
-    "note": "Prognosestand: 25. Dezember 2026, 06:54 Uhr"
+    "note": "Prognosestand: 26. Dezember 2026, 06:44 Uhr"
   },
   "fr": {
     "title": "La météo de Noël 2026",
     "regions": [
       {
         "name": "Nord",
-        "text": "Au nord, le jour de Noël sera le plus souvent très nuageux. Après un début humide durant la nuit, seules quelques gouttes tomberont encore en journée, surtout en Suisse orientale; la limite des chutes de neige remontera vers 1400 à 1800 mètres et un fort vent du nord soufflera sur les sommets. Les températures se situent entre 6 et 9 degrés. À la Saint-Étienne, le vent faiblira, le stratus devrait persister en plaine, tandis que le temps sera ensoleillé et doux en montagne; les températures se situent entre 4 et 8 degrés. Dimanche, les nuages devraient devenir plus nombreux, avec un peu de pluie et de la neige dès 1000 à 1500 mètres, et des températures entre 2 et 6 degrés."
+        "text": "Au nord, la Saint-Étienne sera le plus souvent grise en plaine, car le stratus ne devrait guère se dissiper. Au-dessus de la couche de brouillard, le temps sera en revanche ensoleillé et doux pour la saison, et le vent aura faibli. Les températures se situent entre 1 et 8 degrés. Dimanche, une perturbation devrait apporter beaucoup de nuages et par moments un peu de pluie, avec de la neige dès 1000 à 1500 mètres environ. Les températures se situent alors entre 2 et 7 degrés."
       },
       {
         "name": "Sud",
-        "text": "Au sud, le jour de Noël sera agréable au Tessin: le temps restera sec et le plus souvent ensoleillé, avec des températures entre 8 et 15 degrés. Un fort vent du nord soufflera toutefois sur les sommets. À la Saint-Étienne aussi, le temps devrait être ensoleillé et sec, avec des températures entre 4 et 10 degrés. Dimanche, le ciel sera plutôt partiellement nuageux, mais le temps restera en grande partie sec, avec des températures entre 4 et 9 degrés."
+        "text": "Au sud, la Saint-Étienne restera sèche et le plus souvent ensoleillée; après une matinée en partie brumeuse, seuls quelques nuages passeront. Les températures se situent entre 1 et 9 degrés. Dimanche, le ciel devrait être partiellement nuageux, mais le soleil se montrera encore par moments. Les températures se situent entre 1 et 10 degrés."
       },
       {
         "name": "Ouest",
-        "text": "En Suisse romande, le jour de Noël sera souvent nuageux, mais en grande partie sec; en Valais, le soleil se montrera par moments l'après-midi. Les températures se situent entre 6 et 10 degrés et la neige ne tombera qu'au-dessus de 1400 à 1800 mètres. À la Saint-Étienne, le temps devrait se calmer, avec du soleil en montagne et un possible stratus en plaine; les températures se situent entre 6 et 9 degrés. Dimanche, une perturbation devrait apporter davantage de nuages et des averses, avec de la neige possible dès 1000 à 1500 mètres et des températures entre 3 et 6 degrés."
+        "text": "En Suisse romande, la Saint-Étienne commencera avec du brouillard à basse altitude; au fil de la journée, le temps devrait devenir agréable en de nombreux endroits, surtout en Valais et en montagne. Le temps restera sec, avec des températures entre 1 et 8 degrés. Dimanche, une perturbation devrait apporter davantage de nuages et par moments un peu de pluie, avec de la neige possible dès 1000 à 1500 mètres environ. Les températures se situent entre 2 et 7 degrés."
       }
     ],
-    "note": "Prévisions du 25 décembre 2026 à 6h54"
+    "note": "Prévisions du 26 décembre 2026 à 6h44"
   },
   "it": {
     "title": "Il meteo di Natale 2026",
     "regions": [
       {
         "name": "Nord",
-        "text": "Al nord, il giorno di Natale sarà perlopiù molto nuvoloso. Dopo un inizio umido durante la notte, in giornata cadranno solo poche gocce, soprattutto nella Svizzera orientale; il limite delle nevicate salirà a 1400-1800 metri e sulle vette soffierà un forte vento da nord. Le temperature si attestano tra 6 e 9 gradi. A Santo Stefano il vento si calmerà, in pianura dovrebbe persistere la nebbia alta, mentre in montagna sarà soleggiato e mite; le temperature si attestano tra 4 e 8 gradi. Domenica le nuvole tenderanno ad aumentare, con un po' di pioggia e neve a partire da 1000-1500 metri, e temperature tra 2 e 6 gradi."
+        "text": "Al nord, a Santo Stefano il tempo in pianura sarà perlopiù grigio, perché la nebbia alta difficilmente si dissolverà. Sopra lo strato di nebbia sarà invece soleggiato e mite per la stagione, e il vento si sarà calmato. Le temperature si attestano tra 1 e 8 gradi. Domenica una perturbazione porterà tendenzialmente molte nuvole e a tratti un po' di pioggia, con neve a partire da circa 1000-1500 metri. Le temperature si attestano allora tra 2 e 7 gradi."
       },
       {
         "name": "Sud",
-        "text": "Al sud, il giorno di Natale in Ticino sarà piacevole: il tempo resterà asciutto e perlopiù soleggiato, con temperature tra 8 e 15 gradi. Sulle vette soffierà però un forte vento da nord. Anche a Santo Stefano il tempo dovrebbe essere soleggiato e asciutto, con temperature tra 4 e 10 gradi. Domenica il cielo sarà tendenzialmente parzialmente nuvoloso, ma il tempo resterà in gran parte asciutto, con temperature tra 4 e 9 gradi."
+        "text": "Al sud, a Santo Stefano il tempo resterà asciutto e perlopiù soleggiato; dopo un mattino in parte velato da foschia, passeranno solo poche nuvole. Le temperature si attestano tra 1 e 9 gradi. Domenica il cielo sarà probabilmente parzialmente nuvoloso, ma il sole farà ancora capolino a tratti. Le temperature si attestano tra 1 e 10 gradi."
       },
       {
         "name": "Ovest",
-        "text": "Nella Svizzera occidentale il giorno di Natale sarà spesso nuvoloso, ma in gran parte asciutto; in Vallese il sole farà capolino a tratti nel pomeriggio. Le temperature si attestano tra 6 e 10 gradi e la neve cadrà solo sopra i 1400-1800 metri. A Santo Stefano il tempo dovrebbe calmarsi, con sole in montagna e possibile nebbia alta in pianura; le temperature si attestano tra 6 e 9 gradi. Domenica una perturbazione porterà tendenzialmente più nuvole e rovesci, con neve possibile a partire da 1000-1500 metri e temperature tra 3 e 6 gradi."
+        "text": "Nella Svizzera occidentale Santo Stefano inizierà con nebbia alle basse quote; nel corso della giornata il tempo dovrebbe diventare piacevole in molte zone, soprattutto in Vallese e in montagna. Il tempo resterà asciutto, con temperature tra 1 e 8 gradi. Domenica una perturbazione porterà tendenzialmente più nuvole e a tratti un po' di pioggia, con neve possibile a partire da circa 1000-1500 metri. Le temperature si attestano tra 2 e 7 gradi."
       }
     ],
-    "note": "Previsioni del 25 dicembre 2026 alle ore 06:54"
+    "note": "Previsioni del 26 dicembre 2026 alle ore 06:44"
   }
 }
